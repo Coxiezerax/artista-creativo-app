@@ -1,0 +1,33 @@
+
+body {
+  /* Imagen de fondo (deja una de estas dos opciones) */
+  background-image: url('/public/obra2.jpg');         /* si guardas la imagen en /public */
+  /* background: linear-gradient(135deg,#eef2ff,#e2f6ff); */  /* alternativa sin imagen */
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  margin: 0;
+}
+
+
+.main-offset {
+  padding-top: 4.5rem; /* ajusta si tu navbar es más alto */
+}
+
+
+.hero {
+  min-height: calc(100vh - 6rem); /* resta navbar y footer aproximados */
+  display: flex;
+  align-items: center;
+}
+
+
+.glass-box {
+  background: rgba(255, 255, 255, 0.55);  /* transparencia */
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border-radius: 1rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  padding: 2rem;
+}
